@@ -1,0 +1,8 @@
+{
+  "name": "FAYEZ & NADJAH — Four Years of Love",
+  "description": "A romantic 4th anniversary digital love gift celebrating four years of Fayez and Nadjah since 2022.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
